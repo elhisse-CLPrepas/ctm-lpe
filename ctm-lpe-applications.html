@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Métadonnées SEO -->
+  <title>Blog & App · Générateur de Landing Pages par prompts IA | CTM</title>
+  <meta name="description" content="Boostez vos capacités marketing avec notre blog et notre application : générez des prompts maître pour créer des landing pages performantes, adaptées à 20 niches. Projet du Club Tiriens Maroc (CTM).">
+  <meta name="keywords" content="landing page, générateur de prompts, IA, marketing digital, Club Tiriens Maroc, CTM, formation IA, prompts maître, feuille de route, blog landing pages">
+  <meta name="author" content="Club Tiriens Maroc - Pôle IA & Innovation">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.ctm.ma/landing-pages-ia">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <!-- Google Fonts pour un style académique/littéraire -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <!-- Font Awesome pour les icônes (optionnel) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9fafc;
+      color: #1e2b3c;
+      line-height: 1.6;
+    }
+    h1, h2, h3, h4, .nav-link, .btn, .badge {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      color: #0b2b4f;
+      border-bottom: 2px solid #cbd5e1;
+      padding-bottom: 0.5rem;
+      margin-top: 2rem;
+      margin-bottom: 1.5rem;
+      font-weight: 700;
+    }
+    h3 {
+      color: #1e3a6f;
+      font-weight: 600;
+      margin-top: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .section-intro {
+      font-family: 'Lora', serif;
+      font-size: 1.2rem;
+      color: #2c3e50;
+      background: #ffffffd9;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 4px 12px rgba(0,20,40,0.05);
+    }
+    .card-niche {
+      border: none;
+      border-radius: 1.2rem;
+      background: white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+      transition: transform 0.2s, box-shadow 0.2s;
+      height: 100%;
+    }
+    .card-niche:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 28px rgba(0,40,80,0.1);
+    }
+    .table-niches {
+      background: white;
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.03);
+    }
+    .table-niches th {
+      background-color: #eef2f6;
+      color: #0b2b4f;
+      font-weight: 600;
+      border-bottom: 2px solid #cfddee;
+    }
+    .table-niches td, .table-niches th {
+      padding: 1rem 0.8rem;
+      vertical-align: middle;
+    }
+    .badge-ctm {
+      background-color: #1e4a7a;
+      color: white;
+      font-weight: 500;
+      padding: 0.4rem 0.9rem;
+      border-radius: 2rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.3px;
+    }
+    .btn-outline-ctm {
+      border: 1px solid #1e4a7a;
+      color: #1e4a7a;
+      border-radius: 2rem;
+      padding: 0.4rem 1.5rem;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .btn-outline-ctm:hover {
+      background-color: #1e4a7a;
+      color: white;
+    }
+    .btn-ctm {
+      background-color: #1e4a7a;
+      border: none;
+      color: white;
+      border-radius: 2rem;
+      padding: 0.5rem 2rem;
+      font-weight: 600;
+      box-shadow: 0 4px 8px rgba(0,60,130,0.2);
+    }
+    .btn-ctm:hover {
+      background-color: #0f3a5e;
+    }
+    footer {
+      background-color: #0f1e2f;
+      color: #b0c4de;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #cfdefa;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+    .navbar {
+      background-color: #ffffffec;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 12px rgba(0,30,60,0.05);
+    }
+    .navbar-brand img {
+      height: 42px;
+      width: auto;
+      margin-right: 10px;
+    }
+    .hero-section {
+      background: linear-gradient(145deg, #f0f4fa 0%, #ffffff 100%);
+      padding: 3rem 0 2rem 0;
+      border-bottom: 1px solid #dde3ed;
+    }
+    .blockquote-custom {
+      border-left: 4px solid #1e4a7a;
+      background-color: #f4f8ff;
+      padding: 1.2rem 2rem;
+      border-radius: 0 2rem 2rem 0;
+      font-style: italic;
+    }
+    .code-prompt {
+      background-color: #1e2b3c;
+      color: #e2e8f0;
+      padding: 1.2rem;
+      border-radius: 1rem;
+      font-family: 'Courier New', monospace;
+      font-size: 0.9rem;
+      border-left: 5px solid #4f9fff;
+    }
+    .list-checkmark {
+      list-style: none;
+      padding-left: 0;
+    }
+    .list-checkmark li {
+      padding-left: 1.8rem;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="%231e4a7a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>') left center no-repeat;
+      background-size: 1.2rem;
+      margin-bottom: 0.6rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation avec logo CTM -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <!-- Logo CTM (placeholder texte + effet) -->
+        <img src="https://placehold.co/120x50/1e4a7a/white?text=CTM" alt="Club Tiriens Maroc logo" class="d-inline-block align-text-top">
+        <span class="ms-2 fw-bold" style="color:#0b2b4f;">CLUB TIRIENS MAROC</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCTM" aria-controls="navbarCTM" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCTM">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#niches">20 niches</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#application">Application</a></li>
+          <li class="nav-item"><a class="nav-link" href="#monetisation">Monétisation</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-outline-ctm btn-sm" href="#"><i class="fas fa-rocket me-1"></i>Accès anticipé</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO : accroche et contexte CTM -->
+  <section class="hero-section" id="accueil">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-8">
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="badge-ctm"><i class="fas fa-microchip me-1"></i> Projet IA · 2026</span>
+            <span class="badge-ctm">Booster nos capacités</span>
+          </div>
+          <h1 class="display-4 fw-bold mb-3" style="color:#0b2b4f;">🚀 Blog & Application : <br>Générateur de Landing Pages avec Prompts Maître</h1>
+          <p class="lead fs-4" style="color:#2c3e50;">Maîtrisez l'IA pour créer des pages d'atterrissage à fort taux de conversion. Une initiative du <strong>Club Tiriens Maroc (CTM)</strong> pour apprendre, expérimenter et déployer des outils IA concrets.</p>
+          <div class="blockquote-custom mt-4">
+            <i class="fas fa-quote-left me-2" style="color:#1e4a7a;"></i> « Bienvenue ! Vous souhaitez lancer un blog dédié aux landing pages et développer une application qui génère des prompts maître pour créer facilement des pages d’atterrissage performantes, en fonction d’un sujet et de données associées. » 
+          </div>
+          <div class="mt-4 d-flex flex-wrap gap-3">
+            <a href="#feuille" class="btn btn-ctm btn-lg px-4 py-3"><i class="fas fa-map-signals me-2"></i>Voir la feuille de route</a>
+            <a href="#application" class="btn btn-outline-ctm btn-lg px-4 py-3"><i class="fas fa-robot me-2"></i>Tester le générateur</a>
+          </div>
+        </div>
+        <div class="col-lg-4 d-none d-lg-block text-center">
+          <img src="https://placehold.co/400x350/e9eff6/1e4a7a?text=IA+Landing+Page" alt="Illustration IA" class="img-fluid rounded-4 shadow">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container my-5">
+
+    <!-- 1. Les 20 sujets / activités -->
+    <section id="niches" class="mb-5 scroll-mt">
+      <h2 class="display-6">1. 20 sujets / activités pour des landing pages <span class="badge-ctm ms-3">niches à fort potentiel</span></h2>
+      <p class="section-intro">Ces niches couvrent des secteurs variés, avec un fort potentiel de conversion. Pour chacune, vous pourrez développer un modèle de landing page et un prompt maître spécifique.</p>
+
+      <div class="table-responsive table-niches">
+        <table class="table table-hover align-middle mb-0">
+          <thead>
+            <tr><th>#</th><th>Activité / Niche</th><th>Exemple de landing page</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td><strong>Coach en développement personnel</strong></td><td>Inscription à un webinaire gratuit, appel découverte</td></tr>
+            <tr><td>2</td><td><strong>E‑commerce de produits bio</strong></td><td>Mise en avant d’une box découverte, offre limitée</td></tr>
+            <tr><td>3</td><td><strong>Agence de communication</strong></td><td>Présentation de services, portfolio, demande de devis</td></tr>
+            <tr><td>4</td><td><strong>Consultant en transformation digitale</strong></td><td>Téléchargement d’un livre blanc, audit gratuit</td></tr>
+            <tr><td>5</td><td><strong>Formateur en langues</strong></td><td>Inscription à un cours d’essai, programme personnalisé</td></tr>
+            <tr><td>6</td><td><strong>Startup SaaS (logiciel)</strong></td><td>Essai gratuit, démo produit, comparaison tarifs</td></tr>
+            <tr><td>7</td><td><strong>Restaurant / traiteur</strong></td><td>Menu du jour, réservation en ligne, événements privés</td></tr>
+            <tr><td>8</td><td><strong>Centre de bien‑être (spa, yoga)</strong></td><td>Forfaits découverte, abonnement, ateliers</td></tr>
+            <tr><td>9</td><td><strong>Artisan (plombier, électricien)</strong></td><td>Devis express, intervention d’urgence, garanties</td></tr>
+            <tr><td>10</td><td><strong>Créateur de contenu / influenceur</strong></td><td>Landing page pour une formation, un ebook, un coaching</td></tr>
+            <tr><td>11</td><td><strong>Agence immobilière</strong></td><td>Visite virtuelle, estimation gratuite, biens coup de cœur</td></tr>
+            <tr><td>12</td><td><strong>Club de sport / salle de fitness</strong></td><td>Pass 1 mois offert, planning des cours, adhésion</td></tr>
+            <tr><td>13</td><td><strong>École de musique / cours particuliers</strong></td><td>Inscription à un cours d’essai, programme par instrument</td></tr>
+            <tr><td>14</td><td><strong>Service de livraison de repas</strong></td><td>Code promo, zones de livraison, menu de la semaine</td></tr>
+            <tr><td>15</td><td><strong>Cabinet de conseil en recrutement</strong></td><td>Dépôt de CV, offres d’emploi, service entreprise</td></tr>
+            <tr><td>16</td><td><strong>Organisateur de voyages / agence</strong></td><td>Destinations tendance, devis personnalisé, avis clients</td></tr>
+            <tr><td>17</td><td><strong>Coach sportif en ligne</strong></td><td>Programme sur mesure, application de suivi, nutrition</td></tr>
+            <tr><td>18</td><td><strong>Photographe (mariage, portrait)</strong></td><td>Galerie, tarifs, réservation de séance</td></tr>
+            <tr><td>19</td><td><strong>Service de nettoyage / ménage</strong></td><td>Devis en ligne, forfaits, abonnement mensuel</td></tr>
+            <tr><td>20</td><td><strong>Événementiel (conférences, séminaires)</strong></td><td>Programme, inscription early bird, sponsoring</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-muted mt-3"><i class="fas fa-info-circle me-1"></i> Chaque sujet peut être décliné en plusieurs objectifs (génération de leads, vente directe, branding) et donnera lieu à un <strong>prompt maître</strong> adapté.</p>
+    </section>
+
+    <!-- 2. Structure du blog -->
+    <section id="blog" class="mb-5">
+      <h2>2. Structure du blog « Landing Pages Faciles »</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card-niche p-4">
+            <h3><i class="fas fa-bullseye me-2" style="color:#1e4a7a;"></i> Objectifs</h3>
+            <ul class="list-checkmark">
+              <li>Éduquer sur les bonnes pratiques des landing pages.</li>
+              <li>Présenter des exemples et études de cas.</li>
+              <li>Promouvoir votre application de génération de prompts.</li>
+              <li>Générer du trafic qualifié et des leads pour votre outil.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-niche p-4">
+            <h3><i class="fas fa-layer-group me-2" style="color:#1e4a7a;"></i> Rubriques principales</h3>
+            <ol class="list-group list-group-numbered list-group-flush" style="background: transparent;">
+              <li class="list-group-item bg-transparent"><strong>Bases & Stratégie</strong> – Qu’est‑ce qu’une landing page ? Éléments clés, taux de conversion.</li>
+              <li class="list-group-item bg-transparent"><strong>Par secteur d’activité</strong> – Articles dédiés à chaque niche.</li>
+              <li class="list-group-item bg-transparent"><strong>Tutoriels & Outils</strong> – Comment rédiger un prompt efficace, utilisation de l’app.</li>
+              <li class="list-group-item bg-transparent"><strong>Cas pratiques & Inspirations</strong> – Analyses avant/après, interviews.</li>
+              <li class="list-group-item bg-transparent"><strong>Actualités & Tendances</strong> – Nouvelles fonctionnalités, marketing IA.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="mt-5">Plan éditorial type (premier mois)</h3>
+      <div class="row">
+        <div class="col-md-3 col-6 mb-3"><div class="p-3 bg-white rounded-3 shadow-sm text-center h-100"><span class="badge-ctm">Semaine 1</span><p class="mt-2 fw-semibold">Les 7 erreurs fatales sur une landing page</p></div></div>
+        <div class="col-md-3 col-6 mb-3"><div class="p-3 bg-white rounded-3 shadow-sm text-center h-100"><span class="badge-ctm">Semaine 2</span><p class="mt-2 fw-semibold">Créez votre première landing page avec notre générateur</p></div></div>
+        <div class="col-md-3 col-6 mb-3"><div class="p-3 bg-white rounded-3 shadow-sm text-center h-100"><span class="badge-ctm">Semaine 3</span><p class="mt-2 fw-semibold">Étude de cas : un coach multiplie ses inscriptions par 3</p></div></div>
+        <div class="col-md-3 col-6 mb-3"><div class="p-3 bg-white rounded-3 shadow-sm text-center h-100"><span class="badge-ctm">Semaine 4</span><p class="mt-2 fw-semibold">20 niches rentables (avec prompts prêts à l’emploi)</p></div></div>
+      </div>
+      <p class="fst-italic">Newsletter hebdomadaire reprenant les articles et offrant un accès anticipé à l’application.</p>
+    </section>
+
+    <!-- 3. Application : générateur de prompts maître -->
+    <section id="application" class="mb-5">
+      <h2>3. Application : Générateur de Prompts Maître pour Landing Pages</h2>
+      <div class="card-niche p-4 mb-4">
+        <h3><i class="fas fa-cogs me-2"></i> Concept</h3>
+        <p>Une application web (ou intégrée au blog) qui, à partir d’un <strong>sujet</strong> (ex. « coaching en ligne ») et de <strong>données complémentaires</strong> (public cible, objectif, ton, offre spécifique…), génère un <strong>prompt complet</strong> que l’utilisateur pourra copier/coller dans un outil d’IA (ChatGPT, Claude, etc.) pour obtenir le contenu d’une landing page prête à l’emploi.</p>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-6">
+          <h3>Fonctionnalités clés</h3>
+          <ul class="list-checkmark">
+            <li><strong>Formulaire intelligent</strong> : sujet, objectif, cible, arguments, offre, preuves, ton.</li>
+            <li><strong>Génération du prompt</strong> selon template structuré (copie en un clic).</li>
+            <li><strong>Bibliothèque de prompts pré‑construits</strong> pour les 20 niches.</li>
+            <li><strong>Génération de contenu additionnel</strong> : variantes de titres, accroches email, textes pour réseaux.</li>
+            <li><strong>Export et partage</strong> : sauvegarde, favoris, exemples.</li>
+          </ul>
+          <div class="mt-3">
+            <span class="badge-ctm">Frontend: React/Vue</span>
+            <span class="badge-ctm ms-2">Backend: Node.js / Flask</span>
+            <span class="badge-ctm ms-2">API OpenAI (option)</span>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <h3>Exemple de rendu</h3>
+          <div class="code-prompt">
+            <strong>🎯 Sujet :</strong> Formation en ligne sur le marketing digital<br>
+            <strong>👥 Cible :</strong> entrepreneurs débutants<br>
+            <strong>🎁 Offre :</strong> module gratuit de 5 jours<br>
+            <strong>🗣️ Ton :</strong> motivant, simple<br><br>
+            <em>“Rédige une landing page pour une formation gratuite de 5 jours en marketing digital destinée aux entrepreneurs débutants. Titre percutant, sous‑titre expliquant le bénéfice principal, description des 5 modules, témoignages fictifs mais réalistes, bouton d’inscription avec texte « Je démarre ma formation », une section « À qui s’adresse cette formation ? », et une FAQ en 3 questions. Utilise un ton motivant et accessible.”</em>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Monétisation et stratégie commerciale -->
+    <section id="monetisation" class="mb-5">
+      <h2>4. Monétisation et stratégie commerciale</h2>
+      <p class="lead">Inspirée du kit commercial CTM, adaptée aux landing pages.</p>
+      <div class="row row-cols-1 row-cols-md-3 g-4 mt-2">
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title"><i class="fas fa-gift me-2" style="color:#1e4a7a;"></i>Freemium</h5>
+              <p class="card-text">Accès gratuit à 5 prompts par mois. Idéal pour découvrir.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title"><i class="fas fa-crown me-2" style="color:#1e4a7a;"></i>Premium</h5>
+              <p class="card-text">9,99€/mois ou 99€/an : accès illimité, prompts avancés, historique, export PDF.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title"><i class="fas fa-briefcase me-2" style="color:#1e4a7a;"></i>Pro / Agence</h5>
+              <p class="card-text">29€/mois : gestion multi-comptes, prompts personnalisés, support prioritaire.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h3 class="mt-4">Pipeline de vente simplifié</h3>
+      <ol class="list-group list-group-numbered mb-3 w-75">
+        <li class="list-group-item">Lead magnet : livre blanc « 10 prompts gagnants pour vos landing pages » (email).</li>
+        <li class="list-group-item">Email nurturing : série de conseils et cas clients.</li>
+        <li class="list-group-item">Offre d’essai : 7 jours gratuits de la version premium.</li>
+        <li class="list-group-item">Vente du plan annuel avec réduction.</li>
+        <li class="list-group-item">Upsell : formation avancée « Maîtrisez l’IA pour vos pages de vente ».</li>
+      </ol>
+      <p><strong>KPIs à suivre :</strong> inscriptions, taux conversion gratuit→payant, MRR, CAC, NPS.</p>
+    </section>
+
+    <!-- 5. Prochaines étapes -->
+    <section id="feuille" class="mb-5">
+      <h2>5. Prochaines étapes pour vous</h2>
+      <div class="row">
+        <div class="col-md-8">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item d-flex"><span class="badge-ctm me-3">1</span> Validez la liste des 20 niches (ajustez selon expertise).</li>
+            <li class="list-group-item d-flex"><span class="badge-ctm me-3">2</span> Créez les premiers prompts pour chaque niche et testez-les avec une IA.</li>
+            <li class="list-group-item d-flex"><span class="badge-ctm me-3">3</span> Développez un MVP de l’application (formulaire simple en HTML/JS).</li>
+            <li class="list-group-item d-flex"><span class="badge-ctm me-3">4</span> Lancez le blog avec un article par semaine, en mettant en avant vos prompts.</li>
+            <li class="list-group-item d-flex"><span class="badge-ctm me-3">5</span> Mettez en place un système d’emails pour capturer les visiteurs.</li>
+            <li class="list-group-item d-flex"><span class="badge-ctm me-3">6</span> Itérez en fonction des retours.</li>
+          </ul>
+        </div>
+        <div class="col-md-4 d-flex align-items-center justify-content-center">
+          <img src="https://placehold.co/300x200/dae5f0/1e4a7a?text=CTM+Lab" alt="CTM Lab" class="img-fluid rounded-3 opacity-75">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer avec liens utiles et copyright -->
+  <footer class="pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-5 mb-4">
+          <img src="https://placehold.co/100x40/ffffff/1e4a7a?text=CTM" alt="CTM" class="mb-3">
+          <p class="small">Club Tiriens Maroc – Pôle Innovation & IA. <br>Booster nos capacités, apprendre les outils de l’IA, développer des solutions concrètes pour l’écosystème marocain.</p>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Liens utiles</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-decoration-none"><i class="fas fa-chevron-right me-1"></i> Blog</a></li>
+            <li><a href="#" class="text-decoration-none"><i class="fas fa-chevron-right me-1"></i> Application</a></li>
+            <li><a href="#" class="text-decoration-none"><i class="fas fa-chevron-right me-1"></i> Contact</a></li>
+            <li><a href="#" class="text-decoration-none"><i class="fas fa-chevron-right me-1"></i> Mentions légales</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Rester informé</h5>
+          <p>Recevez les nouveaux prompts et articles.</p>
+          <form class="d-flex">
+            <input type="email" class="form-control form-control-sm me-2" placeholder="Votre email">
+            <button class="btn btn-outline-light btn-sm" type="button">S'abonner</button>
+          </form>
+          <div class="mt-3">
+            <a href="#" class="text-white me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+            <a href="#" class="text-white me-3"><i class="fab fa-x-twitter fa-lg"></i></a>
+            <a href="#" class="text-white"><i class="fab fa-github fa-lg"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="opacity-25">
+      <div class="d-flex justify-content-between small">
+        <span>&copy; 2026 Club Tiriens Maroc (CTM). Tous droits réservés.</span>
+        <span>Propulsé par l’équipe IA · v1.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (pour la navbar toggler etc.) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+  <!-- Pas de JavaScript supplémentaire nécessaire pour la démo, mais on peut ajouter un script pour le formulaire plus tard -->
+</body>
+</html>
